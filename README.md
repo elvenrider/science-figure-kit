@@ -1,5 +1,12 @@
 # science-figure-kit — 과학 그림 원소 플러그인 (v1.0.0, 2026-12-20)
 
+> **이사했습니다.** 이 플러그인은 이제 선생님용 플러그인 모음 [elvenrider/teacher-skill-kit](https://github.com/elvenrider/teacher-skill-kit)에서 배포합니다. 새 판은 그쪽에만 올라옵니다.
+> ```
+> /plugin marketplace add elvenrider/teacher-skill-kit
+> /plugin install science-figure-kit@teacher-skill-kit
+> ```
+> 이미 이 주소로 설치하셨다면 `/plugin uninstall science-figure-kit@science-figure-kit`, `/plugin marketplace remove science-figure-kit` 후 위 두 줄을 실행하세요.
+
 수능(평가원) 기출 그림과 같은 모양의 과학 그림을 Claude가 Python(matplotlib)으로 그리게 하는 플러그인입니다.
 물리·화학·생명과학·지구과학 그림 원소, 수능 표기 관례, 한글 글꼴(Noto Sans KR·Noto Serif KR, OFL)이 들어 있습니다.
 

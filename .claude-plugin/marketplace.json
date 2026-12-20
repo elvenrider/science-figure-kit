@@ -1,6 +1,9 @@
 {
   "name": "science-figure-kit",
-  "owner": { "name": "science-figure-kit" },
+  "owner": {
+    "name": "김동영 (대진여자고등학교 물리 교사)",
+    "url": "https://github.com/elvenrider"
+  },
   "metadata": {
     "description": "수능(평가원) 기출 모양의 과학 그림(물리·화학·생명과학·지구과학)을 Python으로 그리는 원소 모음"
   },

@@ -1,0 +1,14 @@
+{
+  "name": "science-figure-kit",
+  "owner": { "name": "science-figure-kit" },
+  "metadata": {
+    "description": "수능(평가원) 기출 모양의 과학 그림(물리·화학·생명과학·지구과학)을 Python으로 그리는 원소 모음"
+  },
+  "plugins": [
+    {
+      "name": "science-figure-kit",
+      "source": "./plugins/science-figure-kit",
+      "description": "과학 시험 문제·학습지 그림 원소(물리·화학·생명과학·지구과학)와 수능 표기 관례, 한글 글꼴(OFL)"
+    }
+  ]
+}

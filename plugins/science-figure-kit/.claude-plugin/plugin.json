@@ -1,0 +1,6 @@
+{
+  "name": "science-figure-kit",
+  "version": "1.0.0",
+  "description": "과학 시험 문제·학습지 그림(물리·화학·생명과학·지구과학)을 수능(평가원) 기출 모양으로 그리는 Python 원소와 표기 관례",
+  "keywords": ["science", "physics", "chemistry", "biology", "earth-science", "figures", "matplotlib", "korean"]
+}
